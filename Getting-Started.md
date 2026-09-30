@@ -4,17 +4,17 @@
 
 ### npm
 \`\`\`bash
-npm install lombok-charts
+npm install lombokcharts
 \`\`\`
 
 ### pnpm
 \`\`\`bash
-pnpm add lombok-charts
+pnpm add lombokcharts
 \`\`\`
 
 ### yarn
 \`\`\`bash
-yarn add lombok-charts
+yarn add lombokcharts
 \`\`\`
 
 ## Quick Start
@@ -22,7 +22,7 @@ yarn add lombok-charts
 ### Basic Usage
 
 \`\`\`javascript
-import { chart } from 'lombok-charts';
+import { chart } from 'lombokcharts';
 
 chart('#app', {
   data: [
@@ -39,7 +39,7 @@ chart('#app', {
 ### Via CDN (no build step)
 
 \`\`\`html
-<script src="https://cdn.jsdelivr.net/npm/lombok-charts/dist/lombok-charts.umd.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lombokcharts/dist/lombok-charts.umd.min.js"></script>
 <script>
   LombokCharts.chart('#app', {
     data: [{ label: 'A', value: 10 }],
